@@ -1,0 +1,87 @@
+Python 3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license()" for more information.
+
+= RESTART: C:\Users\vklam\OneDrive - Bellevue College\Bellevue College\DEV 108\W6\test_scores.py
+The Test Scores application
+
+Enter test scores
+Enter 'x' to end input
+======================
+Enter test score (or 'x' to quit): x
+Traceback (most recent call last):
+  File "C:\Users\vklam\OneDrive - Bellevue College\Bellevue College\DEV 108\W6\test_scores.py", line 29, in <module>
+    average_score = round(score_total / counter)
+ZeroDivisionError: division by zero
+
+= RESTART: C:\Users\vklam\OneDrive - Bellevue College\Bellevue College\DEV 108\W6\test_scores.py
+The Test Scores application
+
+Enter test scores
+Enter 'x' to end input
+======================
+Enter test score (or 'x' to quit): 50
+Enter test score (or 'x' to quit): 75
+Enter test score (or 'x' to quit): 85
+Enter test score (or 'x' to quit): x
+======================
+Total Score: 210
+Average Score: 35
+
+Bye
+
+= RESTART: C:\Users\vklam\OneDrive - Bellevue College\Bellevue College\DEV 108\W6\test_scores.py
+The Test Scores application
+
+Enter test scores
+Enter 'x' to end input
+======================
+Enter test score (or 'x' to quit): 100
+Enter test score (or 'x' to quit): 90
+Enter test score (or 'x' to quit): 80
+Enter test score (or 'x' to quit): 70
+Enter test score (or 'x' to quit): 60
+Enter test score (or 'x' to quit): x
+======================
+Total Score: 400
+Average Score: 40
+
+Bye
+
+= RESTART: C:\Users\vklam\OneDrive - Bellevue College\Bellevue College\DEV 108\W6\test_scores.py
+The Test Scores application
+
+Enter test scores
+Enter 'x' to end input
+======================
+Enter test score (or 'x' to quit): 30
+Enter test score (or 'x' to quit): 95
+Enter test score (or 'x' to quit): -5
+Test score must be from 0 through 100. Score discarded. Try again.
+Enter test score (or 'x' to quit): 100
+Enter test score (or 'x' to quit): 50
+Enter test score (or 'x' to quit): x
+======================
+Total Score: 275
+Average Score: 31
+
+Bye
+
+= RESTART: C:\Users\vklam\OneDrive - Bellevue College\Bellevue College\DEV 108\W6\test_scores.py
+The Test Scores application
+
+Enter test scores
+Enter 'x' to end input
+======================
+Enter test score (or 'x' to quit): -1
+Test score must be from 0 through 100. Score discarded. Try again.
+Enter test score (or 'x' to quit): 0
+Enter test score (or 'x' to quit): 25
+Enter test score (or 'x' to quit): 101
+Test score must be from 0 through 100. Score discarded. Try again.
+Enter test score (or 'x' to quit): 50
+Enter test score (or 'x' to quit): x
+======================
+Total Score: 75
+Average Score: 9
+
+Bye

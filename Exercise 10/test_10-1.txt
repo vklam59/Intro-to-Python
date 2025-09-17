@@ -1,0 +1,21 @@
+Enter full name:       Joel Murach
+
+Enter password:        Extra54321
+
+Enter your email address: joelmurach.com
+Invalid email. Please try again.
+Enter your email address: joel.murach@com
+Invalid email. Please try again.
+Enter your email address: joel@murach.com
+Enter your phone number: (555) 555-555
+Phone number must be digits and consist of 10 digits.
+Enter your phone number: (555) 555-SPAM
+Phone number must be digits and consist of 10 digits.
+Enter your phone number: (555) 555-5555
+Enter zip code:9800
+Please enter a valid zip code.
+Enter zip code:98007-640
+Please enter a valid zip code.
+Enter zip code:98007
+Hi Joel, thanks for creating an account.
+We'll text you confirmation code to this number:555.555.5555
