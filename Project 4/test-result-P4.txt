@@ -1,0 +1,312 @@
+Python 3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license()" for more information.
+
+= RESTART: C:\Users\vklam\OneDrive - Bellevue College\Bellevue College\Intro to Python Programming\Project 4\hangman.py
+Play the H A N G M A N game
+-------------------------------------------------------------------------------
+Word: _ _ _ _ _ _ _   Guesses: 0   Wrong: 0   Tried: 
+
+Enter a letter: E
+-------------------------------------------------------------------------------
+Word: _ _ _ _ _ _ _   Guesses: 1   Wrong: 1   Tried: E
+____
+Enter a letter: U
+-------------------------------------------------------------------------------
+Word: _ _ _ _ _ _ _   Guesses: 2   Wrong: 2   Tried: E U
+____
+    |
+Enter a letter: I
+-------------------------------------------------------------------------------
+Word: _ I _ _ _ _ _   Guesses: 3   Wrong: 2   Tried: E U I
+____
+    |
+Enter a letter: A
+-------------------------------------------------------------------------------
+Word: _ I _ _ _ _ _   Guesses: 4   Wrong: 3   Tried: E U I A
+____
+    |
+    O
+
+Enter a letter: O
+-------------------------------------------------------------------------------
+Word: _ I _ _ O _ _   Guesses: 5   Wrong: 3   Tried: E U I A O
+____
+    |
+    O
+
+Enter a letter: E
+You already tried that letter.
+Enter a letter: F
+-------------------------------------------------------------------------------
+Word: _ I _ _ O _ _   Guesses: 6   Wrong: 4   Tried: E U I A O F
+____
+    |
+    O
+    |
+
+Enter a letter: S
+-------------------------------------------------------------------------------
+Word: _ I S _ O _ _   Guesses: 7   Wrong: 4   Tried: E U I A O F S
+____
+    |
+    O
+    |
+
+Enter a letter: T
+-------------------------------------------------------------------------------
+Word: _ I S T O _ _   Guesses: 8   Wrong: 4   Tried: E U I A O F S T
+____
+    |
+    O
+    |
+
+Enter a letter: W
+-------------------------------------------------------------------------------
+Word: _ I S T O _ _   Guesses: 9   Wrong: 5   Tried: E U I A O F S T W
+____
+    |
+    O
+   \|
+
+Enter a letter: C
+-------------------------------------------------------------------------------
+Word: _ I S T O _ _   Guesses: 10   Wrong: 6   Tried: E U I A O F S T W C
+____
+    |
+    O
+   \|/
+
+Enter a letter: P
+-------------------------------------------------------------------------------
+Word: _ I S T O _ _   Guesses: 11   Wrong: 7   Tried: E U I A O F S T W C P
+____
+    |
+    O
+   \|/
+    |
+
+Enter a letter: L
+-------------------------------------------------------------------------------
+Word: _ I S T O _ _   Guesses: 12   Wrong: 8   Tried: E U I A O F S T W C P L
+____
+    |
+    O
+   \|/
+    |
+   /
+
+Enter a letter: D
+-------------------------------------------------------------------------------
+Word: _ I S T O _ _   Guesses: 13   Wrong: 9   Tried: E U I A O F S T W C P L D
+____
+    |
+    O
+   \|/
+    |
+    / \
+
+Enter a letter: V
+-------------------------------------------------------------------------------
+Word: _ I S T O _ _   Guesses: 14   Wrong: 10   Tried: E U I A O F S T W C P L D V
+-------------------------------------------------------------------------------
+Sorry, you lost.
+The word was: HISTORY
+
+Do you want to play again (y/n)?: y
+-------------------------------------------------------------------------------
+Word: _ _ _   Guesses: 0   Wrong: 0   Tried: 
+
+Enter a letter: A
+-------------------------------------------------------------------------------
+Word: _ _ _   Guesses: 1   Wrong: 1   Tried: A
+____
+Enter a letter: E
+-------------------------------------------------------------------------------
+Word: _ _ _   Guesses: 2   Wrong: 2   Tried: A E
+____
+    |
+Enter a letter: O
+-------------------------------------------------------------------------------
+Word: _ O _   Guesses: 3   Wrong: 2   Tried: A E O
+____
+    |
+Enter a letter: U
+-------------------------------------------------------------------------------
+Word: _ O _   Guesses: 4   Wrong: 3   Tried: A E O U
+____
+    |
+    O
+
+Enter a letter: U
+You already tried that letter.
+Enter a letter: I
+-------------------------------------------------------------------------------
+Word: _ O _   Guesses: 5   Wrong: 4   Tried: A E O U I
+____
+    |
+    O
+    |
+
+Enter a letter: T
+-------------------------------------------------------------------------------
+Word: T O _   Guesses: 6   Wrong: 4   Tried: A E O U I T
+____
+    |
+    O
+    |
+
+Enter a letter: M
+-------------------------------------------------------------------------------
+Word: T O _   Guesses: 7   Wrong: 5   Tried: A E O U I T M
+____
+    |
+    O
+   \|
+
+Enter a letter: P
+-------------------------------------------------------------------------------
+Word: T O _   Guesses: 8   Wrong: 6   Tried: A E O U I T M P
+____
+    |
+    O
+   \|/
+
+Enter a letter: N
+-------------------------------------------------------------------------------
+Word: T O _   Guesses: 9   Wrong: 7   Tried: A E O U I T M P N
+____
+    |
+    O
+   \|/
+    |
+
+Enter a letter: W
+-------------------------------------------------------------------------------
+Word: T O _   Guesses: 10   Wrong: 8   Tried: A E O U I T M P N W
+____
+    |
+    O
+   \|/
+    |
+   /
+
+Enter a letter: D
+-------------------------------------------------------------------------------
+Word: T O _   Guesses: 11   Wrong: 9   Tried: A E O U I T M P N W D
+____
+    |
+    O
+   \|/
+    |
+    / \
+
+Enter a letter: Y
+-------------------------------------------------------------------------------
+Word: T O Y   Guesses: 12   Wrong: 9   Tried: A E O U I T M P N W D Y
+____
+    |
+    O
+   \|/
+    |
+    / \
+
+-------------------------------------------------------------------------------
+Congratulations! You got it in 12 guesses.
+
+Do you want to play again (y/n)?: n
+Bye!
+
+= RESTART: C:\Users\vklam\OneDrive - Bellevue College\Bellevue College\Intro to Python Programming\Project 4\hangman.py
+Play the H A N G M A N game
+-------------------------------------------------------------------------------
+Word: _ _ _ _ _ _   Guesses: 0   Wrong: 0   Tried: 
+
+Enter a letter: E
+-------------------------------------------------------------------------------
+Word: _ _ _ _ _ _   Guesses: 1   Wrong: 1   Tried: E
+____
+Enter a letter: I
+-------------------------------------------------------------------------------
+Word: _ _ _ _ I _   Guesses: 2   Wrong: 1   Tried: E I
+____
+Enter a letter: U
+-------------------------------------------------------------------------------
+Word: _ _ _ _ I _   Guesses: 3   Wrong: 2   Tried: E I U
+____
+    |
+Enter a letter: O
+-------------------------------------------------------------------------------
+Word: _ _ _ _ I _   Guesses: 4   Wrong: 3   Tried: E I U O
+____
+    |
+    O
+
+Enter a letter: S
+-------------------------------------------------------------------------------
+Word: _ _ _ _ I _   Guesses: 5   Wrong: 4   Tried: E I U O S
+____
+    |
+    O
+    |
+
+Enter a letter: D
+-------------------------------------------------------------------------------
+Word: _ _ _ _ I _   Guesses: 6   Wrong: 5   Tried: E I U O S D
+____
+    |
+    O
+   \|
+
+Enter a letter: F
+-------------------------------------------------------------------------------
+Word: _ _ _ _ I _   Guesses: 7   Wrong: 6   Tried: E I U O S D F
+____
+    |
+    O
+   \|/
+
+Enter a letter: H
+-------------------------------------------------------------------------------
+Word: _ _ _ _ I _   Guesses: 8   Wrong: 7   Tried: E I U O S D F H
+____
+    |
+    O
+   \|/
+    |
+
+Enter a letter: J
+-------------------------------------------------------------------------------
+Word: _ _ _ _ I _   Guesses: 9   Wrong: 8   Tried: E I U O S D F H J
+____
+    |
+    O
+   \|/
+    |
+   /
+
+Enter a letter: K
+-------------------------------------------------------------------------------
+Word: _ _ _ _ I _   Guesses: 10   Wrong: 9   Tried: E I U O S D F H J K
+____
+    |
+    O
+   \|/
+    |
+  / \
+
+Enter a letter: B
+-------------------------------------------------------------------------------
+Word: _ _ B B I _   Guesses: 11   Wrong: 9   Tried: E I U O S D F H J K B
+____
+    |
+    O
+   \|/
+    |
+  / \
+
+Enter a letter: C
+-------------------------------------------------------------------------------
+Word: _ _ B B I _   Guesses: 12   Wrong: 10   Tried: E I U O S D F H J K B C
+-------------------------------------------------------------------------------
+Sorry, you lost.
+The word was: RABBIT

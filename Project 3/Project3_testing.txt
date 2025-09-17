@@ -1,0 +1,409 @@
+   = RESTART: C:/Users/vklam/OneDrive - Bellevue College/Bellevue College/DEV 108/W7/Project 3/tic_tac_toe.py
+ |  | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 1
+X |  | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 2
+X | O | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 3
+X | O | X
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 4
+X | O | X
+_________
+O |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 5
+X | O | X
+_________
+O | X | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 6
+X | O | X
+_________
+O | X | O
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 7
+X | O | X
+_________
+O | X | O
+_________
+X |  | 
+_________
+Player X wins!!!
+Do you want to play again? y/n: y
+ |  | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 1
+X |  | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 2
+X | O | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 3
+X | O | X
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 4
+X | O | X
+_________
+O |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 6
+X | O | X
+_________
+O |  | X
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 9
+X | O | X
+_________
+O |  | X
+_________
+ |  | O
+_________
+Please enter a number from 1 to 9: 5
+X | O | X
+_________
+O | X | X
+_________
+ |  | O
+_________
+Please enter a number from 1 to 9: 7
+X | O | X
+_________
+O | X | X
+_________
+O |  | O
+_________
+Please enter a number from 1 to 9: 8
+X | O | X
+_________
+O | X | X
+_________
+O | X | O
+_________
+It is draw.
+Do you want to play again? y/n: y
+ |  | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 1
+X |  | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 2
+X | O | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 3
+X | O | X
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 5
+X | O | X
+_________
+ | O | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 6
+X | O | X
+_________
+ | O | X
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 8
+X | O | X
+_________
+ | O | X
+_________
+ | O | 
+_________
+Please enter a number from 1 to 9: 
+= RESTART: C:/Users/vklam/OneDrive - Bellevue College/Bellevue College/DEV 108/W7/Project 3/tic_tac_toe.py
+ |  | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 1
+X |  | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 2
+X | O | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 3
+X | O | X
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 5
+X | O | X
+_________
+ | O | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 6
+X | O | X
+_________
+ | O | X
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 8
+X | O | X
+_________
+ | O | X
+_________
+ | O | 
+_________
+Player O wins!!!
+Do you want to play again? y/n: 
+= RESTART: C:/Users/vklam/OneDrive - Bellevue College/Bellevue College/DEV 108/W7/Project 3/tic_tac_toe.py
+ |  | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 1
+X |  | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 2
+X | O | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 3
+X | O | X
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 4
+X | O | X
+_________
+O |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 5
+X | O | X
+_________
+O | X | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 6
+X | O | X
+_________
+O | X | O
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 7
+X | O | X
+_________
+O | X | O
+_________
+X |  | 
+_________
+Player X wins!!!
+Do you want to play again? y/n: y
+ |  | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 1
+X |  | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 2
+X | O | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 3
+X | O | X
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 4
+X | O | X
+_________
+O |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 6
+X | O | X
+_________
+O |  | X
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 5
+X | O | X
+_________
+O | O | X
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 7
+X | O | X
+_________
+O | O | X
+_________
+X |  | 
+_________
+Please enter a number from 1 to 9: 8
+X | O | X
+_________
+O | O | X
+_________
+X | O | 
+_________
+Player O wins!!!
+Do you want to play again? y/n: y
+ |  | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 1
+X |  | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 2
+X | O | 
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 3
+X | O | X
+_________
+ |  | 
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 6
+X | O | X
+_________
+ |  | O
+_________
+ |  | 
+_________
+Please enter a number from 1 to 9: 7
+X | O | X
+_________
+ |  | O
+_________
+X |  | 
+_________
+Please enter a number from 1 to 9: 4
+X | O | X
+_________
+O |  | O
+_________
+X |  | 
+_________
+Please enter a number from 1 to 9: 5
+X | O | X
+_________
+O | X | O
+_________
+X |  | 
+_________
+Player X wins!!!
+Do you want to play again? y/n: n
+Thanks for playing Tic Tac Toe!

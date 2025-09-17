@@ -1,0 +1,536 @@
+Welcome to the Multiplayer Pig Dice Game! 
+Game Rules: 
+- The first player to reach the target score wins. 
+- Each player takes turns to either roll or hold. 
+- If you roll a 1, you lose all points for that turn. 
+- You can hold to save your points for the turn.
+
+Enter the target score to win the game (e.g., 20, 50, 100):10
+--- TURN 1  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Die: 4
+Current score this turn: 4
+Roll or hold? (r/h):h
+Player 1 held with 4  points
+Player 1 total  4  points
+--- TURN 1  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 5
+Current score this turn: 5
+Roll or hold? (r/h):h
+Player 2 held with 5  points
+Player 2 total  5  points
+--- TURN 1  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Oops! You rolled a 1. No points this turn.
+--- TURN 2  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 4
+Current score this turn: 4
+Roll or hold? (r/h):h
+Player 2 held with 4  points
+Player 2 total  9  points
+--- TURN 2  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Die: 4
+Current score this turn: 4
+Roll or hold? (r/h):h
+Player 1 held with 4  points
+Player 1 total  8  points
+--- TURN 2  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 3
+Current score this turn: 3
+Roll or hold? (r/h):h
+Player 2 held with 3  points
+Player 2 total  12  points
+Congratulations! Player 1 wins with a score of 12
+
+= RESTART: C:\Users\vklam\OneDrive - Bellevue College\Bellevue College\DEV 108\W5\project_2.py
+
+Welcome to the Multiplayer Pig Dice Game! 
+Game Rules: 
+- The first player to reach the target score wins. 
+- Each player takes turns to either roll or hold. 
+- If you roll a 1, you lose all points for that turn. 
+- You can hold to save your points for the turn.
+
+Enter the target score to win the game (e.g., 20, 50, 100):10
+--- TURN 1  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Oops! You rolled a 1. No points this turn.
+--- TURN 2  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 6
+Current score this turn: 6
+Roll or hold? (r/h):h
+Player 2 held with 6  points
+Player 2 total  6  points
+--- TURN 2  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Die: 6
+Current score this turn: 6
+Roll or hold? (r/h):h
+Player 1 held with 6  points
+Player 1 total  6  points
+--- TURN 2  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 6
+Current score this turn: 6
+Roll or hold? (r/h):h
+Player 2 held with 6  points
+Player 2 total  12  points
+Congratulations! Player 1 wins with a score of 12
+
+= RESTART: C:\Users\vklam\OneDrive - Bellevue College\Bellevue College\DEV 108\W5\project_2.py
+
+Welcome to the Multiplayer Pig Dice Game! 
+Game Rules: 
+- The first player to reach the target score wins. 
+- Each player takes turns to either roll or hold. 
+- If you roll a 1, you lose all points for that turn. 
+- You can hold to save your points for the turn.
+
+Enter the target score to win the game (e.g., 20, 50, 100):20
+--- TURN 1  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Oops! You rolled a 1. No points this turn.
+--- TURN 2  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 4
+Current score this turn: 4
+Roll or hold? (r/h):h
+Player 2 held with 4  points
+Player 2 total  4  points
+--- TURN 2  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Die: 5
+Current score this turn: 5
+Roll or hold? (r/h):h
+Player 1 held with 5  points
+Player 1 total  5  points
+--- TURN 2  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 3
+Current score this turn: 3
+Roll or hold? (r/h):h
+Player 2 held with 3  points
+Player 2 total  7  points
+--- TURN 2  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Die: 6
+Current score this turn: 6
+Roll or hold? (r/h):h
+Player 1 held with 6  points
+Player 1 total  11  points
+--- TURN 2  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 3
+Current score this turn: 3
+Roll or hold? (r/h):h
+Player 2 held with 3  points
+Player 2 total  10  points
+--- TURN 2  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):h
+Player 1 held with 0  points
+Player 1 total  11  points
+--- TURN 2  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 3
+Current score this turn: 3
+Roll or hold? (r/h):h
+Player 2 held with 3  points
+Player 2 total  13  points
+--- TURN 2  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):h
+Player 1 held with 0  points
+Player 1 total  11  points
+--- TURN 2  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 5
+Current score this turn: 5
+Roll or hold? (r/h):h
+Player 2 held with 5  points
+Player 2 total  18  points
+--- TURN 2  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):h
+Player 1 held with 0  points
+Player 1 total  11  points
+--- TURN 2  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Oops! You rolled a 1. No points this turn.
+--- TURN 3  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):h
+Player 1 held with 0  points
+Player 1 total  11  points
+--- TURN 3  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Oops! You rolled a 1. No points this turn.
+--- TURN 4  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Die: 2
+Current score this turn: 2
+Roll or hold? (r/h):h
+Player 1 held with 2  points
+Player 1 total  13  points
+--- TURN 4  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 3
+Current score this turn: 3
+Roll or hold? (r/h):h
+Player 2 held with 3  points
+Player 2 total  21  points
+Congratulations! Player 2 wins with a score of 21
+
+= RESTART: C:\Users\vklam\OneDrive - Bellevue College\Bellevue College\DEV 108\W5\project_2.py
+
+Welcome to the Multiplayer Pig Dice Game! 
+Game Rules: 
+- The first player to reach the target score wins. 
+- Each player takes turns to either roll or hold. 
+- If you roll a 1, you lose all points for that turn. 
+- You can hold to save your points for the turn.
+
+Enter the target score to win the game (e.g., 20, 50, 100):10
+--- TURN 1  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Die: 5
+Current score this turn: 5
+Roll or hold? (r/h):h
+Player 1 held with 5  points
+Player 1 total  5  points
+--- TURN 1  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 2
+Current score this turn: 2
+Roll or hold? (r/h):h
+Player 2 held with 2  points
+Player 2 total  2  points
+--- TURN 1  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Oops! You rolled a 1. No points this turn.
+--- TURN 2  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 2
+Current score this turn: 2
+Roll or hold? (r/h):h
+Player 2 held with 2  points
+Player 2 total  4  points
+--- TURN 2  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Die: 4
+Current score this turn: 4
+Roll or hold? (r/h):h
+Player 1 held with 4  points
+Player 1 total  9  points
+--- TURN 2  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 4
+Current score this turn: 4
+Roll or hold? (r/h):h
+Player 2 held with 4  points
+Player 2 total  8  points
+--- TURN 2  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Oops! You rolled a 1. No points this turn.
+--- TURN 3  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Oops! You rolled a 1. No points this turn.
+--- TURN 4  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Die: 6
+Current score this turn: 6
+Roll or hold? (r/h):h
+Player 1 held with 6  points
+Player 1 total  15  points
+Congratulations! Player 1 wins with a score of 15
+
+= RESTART: C:\Users\vklam\OneDrive - Bellevue College\Bellevue College\DEV 108\W5\project_2.py
+
+Welcome to the Multiplayer Pig Dice Game! 
+Game Rules: 
+- The first player to reach the target score wins. 
+- Each player takes turns to either roll or hold. 
+- If you roll a 1, you lose all points for that turn. 
+- You can hold to save your points for the turn.
+
+Enter the target score to win the game (e.g., 20, 50, 100):30
+--- TURN 1  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Die: 4
+Current score this turn: 4
+Roll or hold? (r/h):r
+Die: 2
+Current score this turn: 6
+Roll or hold? (r/h):r
+Die: 2
+Current score this turn: 8
+Roll or hold? (r/h):r
+Oops! You rolled a 1. No points this turn.
+--- TURN 2  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):h
+Player 2 held with 0  points
+Player 2 total  0  points
+--- TURN 2  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Oops! You rolled a 1. No points this turn.
+--- TURN 3  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):h
+Player 2 held with 0  points
+Player 2 total  0  points
+--- TURN 3  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Die: 2
+Current score this turn: 2
+Roll or hold? (r/h):r
+Die: 3
+Current score this turn: 5
+Roll or hold? (r/h):r
+Die: 2
+Current score this turn: 7
+Roll or hold? (r/h):r
+Die: 3
+Current score this turn: 10
+Roll or hold? (r/h):h
+Player 1 held with 10  points
+Player 1 total  18  points
+--- TURN 3  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 3
+Current score this turn: 3
+Roll or hold? (r/h):h
+Player 2 held with 3  points
+Player 2 total  3  points
+--- TURN 3  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Oops! You rolled a 1. No points this turn.
+--- TURN 4  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 2
+Current score this turn: 2
+Roll or hold? (r/h):h
+Player 2 held with 2  points
+Player 2 total  5  points
+--- TURN 4  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Die: 3
+Current score this turn: 3
+Roll or hold? (r/h):r
+Die: 5
+Current score this turn: 8
+Roll or hold? (r/h):h
+Player 1 held with 8  points
+Player 1 total  26  points
+--- TURN 4  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):h
+Player 2 held with 0  points
+Player 2 total  5  points
+--- TURN 4  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Oops! You rolled a 1. No points this turn.
+--- TURN 5  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):h
+Player 2 held with 0  points
+Player 2 total  5  points
+--- TURN 5  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Die: 3
+Current score this turn: 3
+Roll or hold? (r/h):r
+Oops! You rolled a 1. No points this turn.
+--- TURN 6  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):h
+Player 2 held with 0  points
+Player 2 total  5  points
+--- TURN 6  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):r
+Die: 2
+Current score this turn: 2
+Roll or hold? (r/h):r
+Die: 5
+Current score this turn: 7
+Roll or hold? (r/h):h
+Player 1 held with 7  points
+Player 1 total  36  points
+Congratulations! Player 1 wins with a score of 36
+
+= RESTART: C:\Users\vklam\OneDrive - Bellevue College\Bellevue College\DEV 108\W5\project_2.py
+
+Welcome to the Multiplayer Pig Dice Game! 
+Game Rules: 
+- The first player to reach the target score wins. 
+- Each player takes turns to either roll or hold. 
+- If you roll a 1, you lose all points for that turn. 
+- You can hold to save your points for the turn.
+
+Enter the target score to win the game (e.g., 20, 50, 100):30
+--- TURN 1  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):h
+Player 1 held with 0  points
+Player 1 total  0  points
+--- TURN 1  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 3
+Current score this turn: 3
+Roll or hold? (r/h):r
+Die: 6
+Current score this turn: 9
+Roll or hold? (r/h):h
+Player 2 held with 9  points
+Player 2 total  9  points
+--- TURN 1  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):h
+Player 1 held with 0  points
+Player 1 total  0  points
+--- TURN 1  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 6
+Current score this turn: 6
+Roll or hold? (r/h):r
+Die: 3
+Current score this turn: 9
+Roll or hold? (r/h):h
+Player 2 held with 9  points
+Player 2 total  18  points
+--- TURN 1  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):h
+Player 1 held with 0  points
+Player 1 total  0  points
+--- TURN 1  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 5
+Current score this turn: 5
+Roll or hold? (r/h):r
+Die: 6
+Current score this turn: 11
+Roll or hold? (r/h):h
+Player 2 held with 11  points
+Player 2 total  29  points
+--- TURN 1  ---
+
+Player 1 's Turn:
+Roll or hold? (r/h):h
+Player 1 held with 0  points
+Player 1 total  0  points
+--- TURN 1  ---
+
+Player 2 's Turn:
+Roll or hold? (r/h):r
+Die: 4
+Current score this turn: 4
+Roll or hold? (r/h):h
+Player 2 held with 4  points
+Player 2 total  33  points
+Congratulations! Player 2 wins with a score of 33
